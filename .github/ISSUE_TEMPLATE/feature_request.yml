@@ -1,0 +1,9 @@
+name:Bug Report description: Report a bug in FUTMinna Campus Transit OSS. title:"[BUG"]: "labels:["bud"]
+body:
+a. type:markdown attributes:value:I Thank you for reporting a problem. Please provide enough information to help us investigate.
+b. type:textarea id:description attributes:label:Bug Description dsecription:Explain the problem you experienced. placeholder:Describe the bug here. validations:required:true
+c.type:textareaid: steps attributes: label:bSteps to Reproduce description: Explain the steps required to reproduce the problem. placeholder:1. Open the application.2. Select a shuttle. 3.Observe the error.validations:required:true
+d. type:textarea id expected attributes:label:Expected Behaviour description:Explain what should have happened.validations:required:true
+e. type: dropdown id: environment attributes label:Operating system description:Select the operating system used. options:-Windows-Linux-macOs-Android-iOS-Other validations:required:true
+f. type: input id: version attributes: label:Application Version description: Enter the application version.placeholder:e.g.1.0.0 validations:required:false        
+g. type:textarea id: actual attributes:label:Actual Behaviour description:Explain what happened instead. validations:required:true
