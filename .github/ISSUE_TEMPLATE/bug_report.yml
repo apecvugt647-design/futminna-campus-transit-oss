@@ -3,7 +3,6 @@ description: Report a bug in FUTMinna Campus Transit
 title: "[BUG]: "
 labels:
   - bug
-
 body:
   - type: textarea
     id: bug_description
