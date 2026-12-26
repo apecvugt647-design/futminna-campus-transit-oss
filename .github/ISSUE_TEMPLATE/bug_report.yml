@@ -9,7 +9,7 @@ body:
     attributes:
       label: Bug Description
       description: Describe the bug.
-    validations:
+    validations: 
       required: true
    - type: textarea
      id: expected
