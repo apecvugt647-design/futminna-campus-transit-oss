@@ -3,25 +3,62 @@ description: Report a bug in FUTMinna Campus Transit
 title: "[BUG]: "
 labels:
   - bug
+
 body:
   - type: textarea
     id: bug_description
     attributes:
       label: Bug Description
-      description: Describe the bug.
-    validations: 
+      description: Describe the problem you encountered.
+      placeholder: Explain the bug here.
+    validations:
       required: true
-   - type: textarea
-     id: expected
-     attributes:
-       label: Actual Behaviour
-       description: what should happen?
-     validations:
-     required: true
-   - type: textarea
-     id: actual
-     attributes:
-       label: Actual Behaviour
-       description: What happened?
-     validations:
-       required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Explain how to reproduce the problem.
+      placeholder: |
+        1. Open the application.
+        2. Select a route.
+        3. Describe what happens.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behaviour
+      description: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behaviour
+      description: What happened instead?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: operating_system
+    attributes:
+      label: Operating System
+      options:
+        - Windows
+        - Linux
+        - macOS
+        - Android
+        - iOS
+    validations:
+      required: true
+
+  - type: input
+    id: app_version
+    attributes:
+      label: Application Version
+      placeholder: "Example: 1.0.0"
+    validations:
+      required: false
