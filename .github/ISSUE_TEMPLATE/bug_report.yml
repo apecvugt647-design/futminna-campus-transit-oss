@@ -1,1 +1,17 @@
+name: Bug Report description: Report a problem with FUTMinna Campus Tansit. title:"[BUG]": "labels: 
+. bug
+body:
+. type: markdown attributes: value: Thank you for reporting a bug. Please provide details about the problem.
+. type: textarea id: description attributes: label:Bug Description description:Describe the problem you encountered. placeholder:Explain the bug here. validations: required:true
+. type: textarea id: steps attributes: label:Steps to Reproduce description:Explain how to reproduce description:Explain how to reproduce the problem. placeholder: 1. Open the application. 2. Select a shuttle. 3. Observe the problem. validations:required:true
+. type: textarea id: expected attributes: label: Expected Behaviour decription:What should have happened? validations:required:true
+. type: dropdown id:operating_system attributes: label: Operating System options: -Windows- Linux- MacOS- Android- iOS- Other validations:required:true
+. type: input id: version attributes: label:Application Version placeholder:e.g. 1.0.0 validations:required:false
+
+
+
+
+
+
+
 
